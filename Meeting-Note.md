@@ -1,0 +1,1 @@
+The meeting will be conducted on discord general channel remotely (unless specifically noticed)
