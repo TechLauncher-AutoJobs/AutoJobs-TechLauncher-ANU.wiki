@@ -1,9 +1,4 @@
-# AutoJobs-TechLauncher-ANU
-
-
-
 ## Important Link
-
 
 Administrative
 - [Landing Page - AWAITING EDIT](https://github.com/SuoweiHu/AutoJobs-TechLauncher-ANU/wiki/Landing-Page)
