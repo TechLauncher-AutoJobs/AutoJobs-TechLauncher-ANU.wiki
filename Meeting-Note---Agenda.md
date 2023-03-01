@@ -114,7 +114,7 @@ c.	Dubbing
 <br />
 <br />
 
-## 2023.03.02 AutoJobs Agenda for Tuesday Tutorial
+## 2023.03.02 tutorial agenda
 
 Content 
 1. speeding through some of the house keeping stuff   == (5min, Suowei)==
