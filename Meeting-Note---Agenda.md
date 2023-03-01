@@ -1,11 +1,7 @@
-***
----
-
-[TOC]
-
----
-***
-
+<br />
+<br />
+<br />
+<br />
 
 ## 2023.02.25 client meeting
 
@@ -72,3 +68,111 @@ goal number 1
 - have everything understand the scope and tech stack 
 goal 2 
 - if you are not aware do some learning to make sure you catch up
+
+
+<br />
+<br />
+<br />
+
+## 2023.02.26 team meeting
+1.	Landing page (a) and Client meeting tool (b)
+a.	GitHub
+b.	Zoom & Email
+2.	Management Tool
+a.	GitHub
+3.	Task selection
+a.	Research and self-learning
+b.	Building ERM (entity relation map)
+c.	Web crawler to collect ACT government job data
+d.	A website for user data collection(Minimum Value Product)
+e.	Job database
+f.	User database
+g.	Cloud base system (Virtual Machine with Linux?)
+h.	Searching algorithm
+i.	Mail server
+j.	Future improvement
+4.	Audit one preparation
+a.	the setup of tooling for development, management of tasks, and project repository
+b.	create a Statement of Work (SoW) and signed by client – [SoW]
+c.	project milestones, scheduling and deliverables for the semester – [timeline] 
+d.	technical and other constraints (eg. reliability, security, safety)
+e.	identification of resources, risks, potential costs and who will bear them – [risk register]
+f.	completion of [Non-Disclosure Agreement and any Intellectual Property](https://comp.anu.edu.au/TechLauncher/current_students/course_outline/ip) concerns – [IP agreement]
+g.	show evidence that the team complete a problematisation analysis supported by the Project Client Map – [problematisation analysis]
+h.	articulate your client’s vision and objectives
+i.	show evidence of stakeholder analysis – [stakeholder analysis]
+j.	Value Proposition Canvas
+k.	Empathy Map Canvas
+l.	Project Client Map
+5.	Timeline
+6.	Show case video
+a.	Video editing
+b.	Script writing
+c.	Dubbing
+
+<br />
+<br />
+<br />
+
+## 2023.03.02 AutoJobs Agenda for Tuesday Tutorial
+
+Content 
+1. speeding through some of the house keeping stuff   == (5min, Suowei)==
+	- communication channel 
+	- version control and deployment 
+		- [Github]
+			- [techlauncher.autojobs@gmail.com]
+			- [TheGoodLifeIsCalling ]
+		- AWS, Docker (still under research by @Kent Leung
+	- documentation platform
+		- [GitHub - Wiki]
+			- [techlauncher.autojobs@gmail.com]
+			- [TheGoodLifeIsCalling ]
+		- where to find the technical docs and meeting notes etc 
+		- GitHub account for auditing purpose 
+
+2. project management & administration  == (10min, Xueer)==
+	- project management 
+		- agile methodology 
+			- reasoning 
+			- details 
+	- project management suite (tools)
+		- [GitHub - Project / Board]
+			- [techlauncher.autojobs@gmail.com]
+			- [TheGoodLifeIsCalling ]
+
+3. administration (5min, Xueer)
+	- major documentation 
+		- ★ ip agreement 
+			- draft 
+			- signatures
+		- ★ statement of work 
+			- project mile stones 
+			- deliverable items in timeline
+	- others
+		- stakeholder & risk related (analysis/log)
+		-  project client map; problematisation; value proposition canvas; empathy canvas 
+
+
+3. architect and role division ==(10min, Suowei)==
+	(module break down) 
+	- architect
+		- current proposed draft and data flow work down 
+			- [DrawIO] (require the GitHub authorisation)
+				- [techlauncher.autojobs@gmail.com]
+				- [TheGoodLifeIsCalling ]
+		- continue refinement (will later be completed into proper ER Diagram by @Xueer
+	- role division 
+		- project management
+		- frontend 
+		- backend 
+ 
+4. Other ==(remainder of the time, All Members)==
+	further discussions 
+
+Participant 
+- **Xueer Zhangsong**(Spokesperson): u7079320@anu.edu.au
+- **Suowei Hu**(Spokesperson): u6966459@anu.edu.au
+- **Yuxiao Liu**: u7371990@anu.edu.au
+- **Xiaoting Ma:** u7433915@anu.edu.au
+- **Kent Leung**: u6419954@anu.edu.au
