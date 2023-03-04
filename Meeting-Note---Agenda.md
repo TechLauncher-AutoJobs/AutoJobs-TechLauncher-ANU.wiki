@@ -40,10 +40,6 @@ CIEL mentioned the cloud,
 do not want to run it on a local machine 
 AWS server 24 x 7
 
-████████████████████
-█ 📌 Todo at 2023-02-25, 10:37: docker ???/
-████████████████████
-
 database to be on cloud as well 
 nothing on anyone's laptop 
 
