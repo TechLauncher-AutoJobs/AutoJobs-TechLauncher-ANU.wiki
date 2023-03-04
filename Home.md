@@ -1,7 +1,7 @@
 
 
 ## If you are new here...
-![https://cln.sh/kMjwcMZtcR8FYypD7gLM](https://cln.sh/kMjwcMZtcR8FYypD7gLM)
+![https://cln.sh/kMjwcMZtcR8FYypD7gLM](https://media.cleanshot.cloud/media/47164/dTROoqkZbi1v4Ku2GFuqGbOs3FsieFeIhDB5m0KZ.jpeg?Expires=1677981300&Signature=QnYt64f2giVF9RlL6UpiZUyuX4yQ7bEiTgphnmRUoYX~NufhEb54OIUVnJ1qANUCuwzf1hrSpDha0KxlPeixsvPJ9z6tICnMqgtszAzR8TzTih3kshGHiDIhKqYzSdsCPlU4LMR8dp6O5wPmdTPEZGV-W095Mv6Vfq1TuX0ajpUfXP11zXLDaDPQpcpJNyLYe1r0F-FNmh4jrqJc16IUNH-BX9atyWeHC4XQ~xT6Nb6hWgafhQW8svsxt9eXGZ-AJrzwkArwOHu5l1hd8Wv17MZohP6sVHTO~JGD51l2Xd6pEaYo23cnqEEPheCGZs7DRBapsKln7vWiRr7sWLKJgg__&Key-Pair-Id=K269JMAT9ZF4GZ)
 
 ## Project Over
 
