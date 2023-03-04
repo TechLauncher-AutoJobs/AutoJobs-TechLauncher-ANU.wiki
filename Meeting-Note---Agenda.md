@@ -176,3 +176,16 @@ Participant
 - **Yuxiao Liu**: u7371990@anu.edu.au
 - **Xiaoting Ma:** u7433915@anu.edu.au
 - **Kent Leung**: u6419954@anu.edu.au
+
+## 2023.03.02 tutorial notes 
+(Please read in reverse order)
+- https://cln.sh/NG1MWVg0FWqnFY8YLzs0
+- https://cln.sh/D2c4cwkCkbltBDM8WyzC
+- https://cln.sh/D2c4cwkCkbltBDM8WyzC
+- https://cln.sh/tfN2Lcg9z6XjGlB95GKh
+- https://cln.sh/47X36rSJgty2Y0QlR2ww
+- https://cln.sh/9Y3RqQfk5nCQlVR3cFG8
+- https://cln.sh/CMPtx1LxPjYPZGmGLJmR
+- https://cln.sh/gsWSn4JFvZbtBCb8wvLC
+- https://cln.sh/NYkFzFkp2JMYGPc2yj2g
+- Written notes, kindly refer to member Suowei Hu if you cannot read his sketchy text
