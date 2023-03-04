@@ -1,4 +1,9 @@
-## Project Overview
+
+
+## If you are new here...
+![https://cln.sh/kMjwcMZtcR8FYypD7gLM](https://cln.sh/kMjwcMZtcR8FYypD7gLM)
+
+## Project Over
 
 Automated Job Finder, or Auto Job (The Project) is a non-profit initiative that thrives to use simple technology to make big impact. Statistics shows that public servants change positions every 18 month, and sample survey confirms public servants take manual position search on weekly basis. Starting with serving public servants, the Project aims to replace such manual search with a customised weekly report on the most recent job market. Unlike Seek/Indeed, the Project will provide much more specific customisation including position classification, department, security clearance requirement, etc.
 
